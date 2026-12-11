@@ -1,10 +1,13 @@
-Countera website, complete site, 10 Dec 2026
+Countera website, complete site, 11 Dec 2026
 
 This folder is the whole countera.ai website. Upload everything in it to the
 web root of countera.ai, keeping the folder structure and overwriting existing files.
 Nothing on the server needs to be deleted.
 
 What changed since the current live site:
+  privacy.html (NEW)   Privacy Policy page; legal entity is Artha Retail Solutions Corporation.
+  Every page           Legal entity updated from "Artha, Inc." to Artha Retail Solutions
+                       Corporation; footer Privacy links now open privacy.html.
   products.html (NEW)  The Products page: eleven AI-native products, each integrating
                        with the Countera Platform Core or any other ERP.
   Every page           Mobile menu now opens and closes on phones, and the menu has a
