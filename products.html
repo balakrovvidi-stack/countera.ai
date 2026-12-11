@@ -332,6 +332,28 @@ footer{padding:56px 0 32px;background:#071A2F;color:rgba(255,255,255,.5)}
   .eco-node b{font-size:14.5px}
 }
 </style>
+<style id="nav-dd">
+/* top-bar Products menu (Dec 2026) */
+.dd{position:relative;display:flex;align-items:center}
+.dd .car{font-size:11px;margin-left:3px}
+.dd-m{display:none;position:absolute;top:calc(100% + 14px);left:-16px;background:#fff;border-radius:14px;box-shadow:0 20px 40px rgba(14,42,71,.14);padding:10px;min-width:290px;border:1px solid rgba(14,42,71,.06);z-index:1001}
+.dd-m::before{content:'';position:absolute;left:0;right:0;top:-16px;height:16px}
+.dd:hover .dd-m,.dd:focus-within .dd-m{display:block}
+.dd-m a{display:block!important;padding:10px 12px!important;border-radius:10px;margin:0!important;text-align:left!important}
+.dd-m a::after{display:none!important}
+.dd-m a:hover{background:#F1F5F9}
+.dd-m b{display:block;color:#0E2A47;font-size:15px;font-weight:600}
+.dd-m small{display:block;color:#64748B;font-size:13px;font-weight:400;margin-top:2px}
+nav a[aria-current="page"],.dd-m a[aria-current="page"] b{color:#0E2A47!important;font-weight:600}
+@media (max-width:768px){
+  .dd{display:block}.dd .car{display:none}
+  .dd-m{display:block;position:static;box-shadow:none;border:0;padding:0 0 0 14px;min-width:0;background:none}
+  .dd-m::before{display:none}.dd-m small{display:none}
+  .dd-m b{font-weight:500;color:#64748B;font-size:15px}
+  .dd-m a{padding:9px 4px!important}
+  .nav-r:not(.mnav-open) .dd{display:none}
+}
+</style>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="cmark" viewBox="0 0 100 100"><defs><linearGradient id="cb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#22A7E6"/><stop offset="1" stop-color="#0B5ED7"/></linearGradient><linearGradient id="cg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#34C98A"/><stop offset="1" stop-color="#17A673"/></linearGradient><linearGradient id="cs" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1E7FE0"/><stop offset="1" stop-color="#0D3F8F"/></linearGradient></defs><g stroke-linejoin="round" stroke-width="3"><path d="M12 54 L32 45 L32 83 Q22 86 12 89 Z" fill="url(#cb)" stroke="url(#cb)"/><path d="M39 41 L59 31 L59 74 Q49 78 39 81 Z" fill="url(#cb)" stroke="url(#cb)"/><path d="M66 20 L87 8 L87 56 Q77 62 66 67 Z" fill="url(#cg)" stroke="url(#cg)"/><path d="M6 97 C40 93 70 80 94 60 L94 89 Q94 97 86 97 Z" fill="url(#cs)" stroke="url(#cs)"/></g></symbol></svg>
@@ -341,10 +363,15 @@ footer{padding:56px 0 32px;background:#071A2F;color:rgba(255,255,255,.5)}
   <div class="container">
     <a href="/" class="logo"><img src="logo.png" height="64" alt="Countera"></a>
     <ul class="nav-links" id="navLinks">
-      <li><a href="/#ecosystem">Platform</a></li>
-      <li><a href="/products.html" class="active">Products</a></li>
-      <li><a href="/intelligence.html">Intelligence</a></li>
-      <li><a href="/ecommerce.html">E-Commerce</a></li>
+      <li class="dd"><a href="/products.html" class="dd-t" aria-current="page">Products <span class="car">&#9662;</span></a>
+        <div class="dd-m">
+          <a href="/products.html" aria-current="page"><b>All products</b><small>The eleven AI-native products</small></a>
+          <a href="/intelligence.html"><b>Intelligence</b><small>AI-native retail operating system</small></a>
+          <a href="/ecommerce.html"><b>E-Commerce</b><small>End-to-end online retail</small></a>
+          <a href="/pricesentry.html"><b>PriceSentry</b><small>Competitor price tracking and auto pricing</small></a>
+        </div></li>
+      <li><a href="/story.html">Store Story</a></li>
+      <li><a href="/sherpa">Sherpa Help</a></li>
       <li><a href="/careers.html">Careers</a></li>
       <li><a href="/demo.html" class="btn-primary">Request a Demo</a></li>
     </ul>
@@ -456,7 +483,7 @@ footer{padding:56px 0 32px;background:#071A2F;color:rgba(255,255,255,.5)}
 <footer>
   <div class="container">
     <div class="footer-inner">
-      <span>&copy; 2026 Artha Retail Solutions Corporation. All rights reserved. <a href="/">countera.ai</a></span>
+      <span>&copy; 2026 Artha Retail Solutions Corporation. All rights reserved. <a href="/">countera.ai</a> · <a href="/privacy.html">Privacy</a></span>
       <span>The Countera ecosystem. <a href="/sherpa">Sherpa Help</a></span>
     </div>
   </div>
